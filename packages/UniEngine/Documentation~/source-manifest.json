@@ -1,0 +1,51 @@
+{
+  "repository": "https://github.com/dove-creative/uniengine",
+  "branch": "main",
+  "revision": "461f788ce263c50598ba5c4bec20bdd15a4c9f16",
+  "targetFramework": "netstandard2.1",
+  "buildConfiguration": "Release",
+  "packages": [
+    {
+      "repository": "https://github.com/dove-creative/blackbox-system",
+      "commit": "05eeecbd57c7884b86bcf97e073003a9c94e6fb1",
+      "id": "BlackThunder.BlackboxSystem",
+      "version": "0.2.1",
+      "file": "BlackThunder.BlackboxSystem.0.2.1.nupkg",
+      "sha256": "0C630206C104C7EA729406A342A16DCB812DB3CD8DEC4034F2A16217DEB43C42"
+    }
+  ],
+  "assemblies": [
+    {
+      "file": "BlackThunder.BlackboxSystem.dll",
+      "sha256": "5ed74d9d7d06ad91c4da7cacb02deddedc712a91889409919daca2381abffe65"
+    },
+    {
+      "file": "Microsoft.Bcl.AsyncInterfaces.dll",
+      "sha256": "82c3eb14261e9eda644d66abebc7a57530ea062c0b0813dc36b0681546d26e49"
+    },
+    {
+      "file": "System.IO.Pipelines.dll",
+      "sha256": "9f5514995fc52aad781a2f7fc8ef999ecc78e8ccacaa15a6491d550de7f55bcf"
+    },
+    {
+      "file": "System.Runtime.CompilerServices.Unsafe.dll",
+      "sha256": "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297"
+    },
+    {
+      "file": "System.Text.Encodings.Web.dll",
+      "sha256": "6630388e3573f1d6500891723b30f21d8545e14370707b4d4328e6f61aaca233"
+    },
+    {
+      "file": "System.Text.Json.dll",
+      "sha256": "136262fc12b3473cf408a4f5a3e604c73019b8baa0d3593205a87df67c7c4228"
+    },
+    {
+      "file": "UniEngine.dll",
+      "sha256": "56c95a198382639dbbe82dc582bcd5e127555061d3583f7fa4c18721815be12c"
+    }
+  ],
+  "verification": {
+    "date": "2026-11-27",
+    "upstream": "Release build succeeded with zero warnings and zero errors."
+  }
+}

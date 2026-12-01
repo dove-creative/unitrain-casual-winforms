@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+.verification/
+tmp/
+
+# Standalone distributions are attached to GitHub releases.
+/dist/
+
+# UniTest outputs stay next to the test documents but are not versioned.
+tests/**/*.trx
+tests/**/*.log

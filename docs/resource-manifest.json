@@ -1,0 +1,322 @@
+[
+  {
+    "file": "Resources/Common/Background.bmp",
+    "source": "UniTrain_Resources/backGround.bmp",
+    "sha256": "921C5B6C191E36E5CDF6E1238698B3ACACF72C212BF3A3342BA80921BCF20E7A"
+  },
+  {
+    "file": "Resources/Common/Fade.bmp",
+    "source": "Images/transition.bmp",
+    "sha256": "7E7F016E781F92E8A84FD55C0FFC3C1A77A12CB28A54DA857BACC4799AA8652A"
+  },
+  {
+    "file": "Resources/Common/MenuPanel.bmp",
+    "source": "Images/transitionBase.bmp",
+    "sha256": "E983B6F62E339B99E10BB97367EA3B1A243B61D7B7EB2BDCFA2033C0010D5549"
+  },
+  {
+    "file": "Resources/Intro/Intro.bmp",
+    "source": "UniTrain_Resources/Intro/intro.bmp",
+    "sha256": "6CBB97364CCDFEBAF4D1178D94F1FE67056406C141F04F98F5F6CB82B2F0E178"
+  },
+  {
+    "file": "Resources/Intro/Stage1Button.bmp",
+    "source": "UniTrain_Resources/Intro/button1.bmp",
+    "sha256": "4DD7888C72F81AB2D47C0542ECB750B64E6C74D520E7BFB3951A8A2E858B05D8"
+  },
+  {
+    "file": "Resources/Intro/Stage2Button.bmp",
+    "source": "UniTrain_Resources/Intro/button2.bmp",
+    "sha256": "0960042B484A16C3F5F9715BCA676155ED52A2E0892A8ACB87125FAED4CBD449"
+  },
+  {
+    "file": "Resources/Intro/TutorialButton.bmp",
+    "source": "UniTrain_Resources/Intro/button0.bmp",
+    "sha256": "3349A8C57370EC344C55B5C79C1CE149362E8BBC666E17C50C2532440FF30465"
+  },
+  {
+    "file": "Resources/Menu/QuitButton.bmp",
+    "source": "UniTrain_Resources/UIs/GD_button0.bmp",
+    "sha256": "C5C1259BBF81E8ABE9402993817A8637EB4C67DF09F1B88055F606D0D2D7FF1C"
+  },
+  {
+    "file": "Resources/Menu/RestartButton.bmp",
+    "source": "UniTrain_Resources/UIs/GD_button2.bmp",
+    "sha256": "E7CDD4C02612DE8AA7EFCB553AA2A9C4F0C7C9EEAC49D4AB44C78B420AA21720"
+  },
+  {
+    "file": "Resources/Menu/TitleButton.bmp",
+    "source": "UniTrain_Resources/UIs/GD_button1.bmp",
+    "sha256": "11A6739C2225DD2A7ABCD094B60651F73A0603DFC378EF6A9F5431E86107E922"
+  },
+  {
+    "file": "Resources/Stage0/ChapterButton.bmp",
+    "source": "UniTrain_Resources/Stage0/diaButtonUp.bmp",
+    "sha256": "9BB677E39960FD7BD0E9E113E32D3D1FB250F32D6B0EDA3C9508D146CF85DC53"
+  },
+  {
+    "file": "Resources/Stage0/ChapterInfo.bmp",
+    "source": "UniTrain_Resources/Stage0/chapterInfo.bmp",
+    "sha256": "61B41A187E7DDCDD848918CE94B3488C025B17C1AEE79FEC711CE872AD6705F7"
+  },
+  {
+    "file": "Resources/Stage0/ChapterPanel.bmp",
+    "source": "UniTrain_Resources/Stage0/chapterBase.bmp",
+    "sha256": "B052CB4A1CD9E4332554F4C2A9524BEAADC4551FF4DD0D82CF1093A0C320B034"
+  },
+  {
+    "file": "Resources/Stage0/ChapterStartButton.bmp",
+    "source": "UniTrain_Resources/Stage0/startButton.bmp",
+    "sha256": "A3189AE0DD327A43FCA092673876529284C0789E9BA467709E1D4EE2EC5D6586"
+  },
+  {
+    "file": "Resources/Stage0/Diagram/DiagramBox.bmp",
+    "source": "UniTrain_Resources/Stage0/diagram/diagramBox0.bmp",
+    "sha256": "8FEEB78B1BFAB7E6CA4C916755520AFF50246E9353ACE9819F5C8A0A36CAB9F4"
+  },
+  {
+    "file": "Resources/Stage0/Diagram/EditButton.bmp",
+    "source": "UniTrain_Resources/Stage0/diagram/move_ui.bmp",
+    "sha256": "0C7680EE35446C6329C49F685B4F325A932609B94BC1977FD74F3D19A44B8449"
+  },
+  {
+    "file": "Resources/Stage0/Diagram/Node.bmp",
+    "source": "UniTrain_Resources/Stage0/diagram/node.bmp",
+    "sha256": "20DCBD6C1F899753E9A2E222DD9E1C0B8D029E835BD4D11FDEE6D7AD34ADD966"
+  },
+  {
+    "file": "Resources/Stage0/Diagram/RedTrainButton.bmp",
+    "source": "UniTrain_Resources/Stage0/diagram/train_red.bmp",
+    "sha256": "CA77435A9434C616FFA2021A57CC8FBEB714B75B34CE98968CEE0EE669E0AC2F"
+  },
+  {
+    "file": "Resources/Stage0/Diagram/StartButton.bmp",
+    "source": "UniTrain_Resources/Stage0/diagram/startButton.bmp",
+    "sha256": "6A550C0EBE86F511D49560EEE5BCE248B9776D3649F4490C7F35BB90473870FD"
+  },
+  {
+    "file": "Resources/Stage0/Diagram/Station100.bmp",
+    "source": "UniTrain_Resources/Stage0/diagram/100.bmp",
+    "sha256": "6FE0C556208F340EE1092111AA0A86AA7CF508F25A4B288DD8076B48326933BE"
+  },
+  {
+    "file": "Resources/Stage0/Diagram/Station101.bmp",
+    "source": "UniTrain_Resources/Stage0/diagram/101.bmp",
+    "sha256": "4ADBF89E778E3A0CD029A8FAC8B1CE27F5B05651F682DED2DC63EC759EE97878"
+  },
+  {
+    "file": "Resources/Stage0/DiagramBoard.bmp",
+    "source": "UniTrain_Resources/Stage0/diagram.bmp",
+    "sha256": "CC2955A4F47DFBAF43592ABC59A2E824C586251027C8CF69CBE58433D72EA433"
+  },
+  {
+    "file": "Resources/Stage0/DiagramPanel.bmp",
+    "source": "UniTrain_Resources/Stage0/diagramBase.bmp",
+    "sha256": "4E7AA0209D6EC8B675B8222421076C6EEB9C30BD01B7627A4FF707C38CF4409F"
+  },
+  {
+    "file": "Resources/Stage0/RailBoard.bmp",
+    "source": "UniTrain_Resources/Stage0/rail.bmp",
+    "sha256": "CED731E1C6D65F779F8C568725936022F05B360EE866C474E774714ED678D7A1"
+  },
+  {
+    "file": "Resources/Stage0/RailPanel.bmp",
+    "source": "UniTrain_Resources/Stage0/railBase.bmp",
+    "sha256": "3BC70E498F1733A255173990DC59E2783380EABE2C058FC68325004D20D07EAD"
+  },
+  {
+    "file": "Resources/Stage0/Train0.bmp",
+    "source": "UniTrain_Resources/Stage0/train.bmp",
+    "sha256": "BDABEABFFE27BEC9F862F9FB44E051BA48622F1305B06405C6A1C5AE25BF6FFE"
+  },
+  {
+    "file": "Resources/Stage1/ChapterButton.bmp",
+    "source": "UniTrain_Resources/Stage1/diaButtonUp.bmp",
+    "sha256": "9BB677E39960FD7BD0E9E113E32D3D1FB250F32D6B0EDA3C9508D146CF85DC53"
+  },
+  {
+    "file": "Resources/Stage1/ChapterInfo.bmp",
+    "source": "UniTrain_Resources/Stage1/chapterInfo.bmp",
+    "sha256": "2BDE30736A06909F76F30365684BD9E82AA0C0DD78C149FA55D555539989B620"
+  },
+  {
+    "file": "Resources/Stage1/ChapterPanel.bmp",
+    "source": "UniTrain_Resources/Stage1/chapterBase.bmp",
+    "sha256": "B052CB4A1CD9E4332554F4C2A9524BEAADC4551FF4DD0D82CF1093A0C320B034"
+  },
+  {
+    "file": "Resources/Stage1/ChapterStartButton.bmp",
+    "source": "UniTrain_Resources/Stage1/startButton.bmp",
+    "sha256": "A3189AE0DD327A43FCA092673876529284C0789E9BA467709E1D4EE2EC5D6586"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/DiagramBox.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/diagramBox0.bmp",
+    "sha256": "8FEEB78B1BFAB7E6CA4C916755520AFF50246E9353ACE9819F5C8A0A36CAB9F4"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/EditButton.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/move_ui.bmp",
+    "sha256": "0C7680EE35446C6329C49F685B4F325A932609B94BC1977FD74F3D19A44B8449"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/GreenTrainButton.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/train_green.bmp",
+    "sha256": "DFA0059A46B34544CEF487FAE58DED5C54A8C1C50D23FA0E9A40066DEE2AB03B"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/Node.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/node.bmp",
+    "sha256": "20DCBD6C1F899753E9A2E222DD9E1C0B8D029E835BD4D11FDEE6D7AD34ADD966"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/RedTrainButton.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/train_red.bmp",
+    "sha256": "CA77435A9434C616FFA2021A57CC8FBEB714B75B34CE98968CEE0EE669E0AC2F"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/StartButton.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/startButton.bmp",
+    "sha256": "6A550C0EBE86F511D49560EEE5BCE248B9776D3649F4490C7F35BB90473870FD"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/Station100.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/100.bmp",
+    "sha256": "6FE0C556208F340EE1092111AA0A86AA7CF508F25A4B288DD8076B48326933BE"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/Station101.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/double.bmp",
+    "sha256": "BD5016A7C85C940CDFC75666E2AB68C48668EB202CF29009653205C95158E842"
+  },
+  {
+    "file": "Resources/Stage1/Diagram/Station102.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram/102.bmp",
+    "sha256": "B8AD9F7E4BA31A97390304F1CAC7792835AE5713EB4C89401423CE89F2B6AC6C"
+  },
+  {
+    "file": "Resources/Stage1/DiagramBoard.bmp",
+    "source": "UniTrain_Resources/Stage1/diagram.bmp",
+    "sha256": "CC2955A4F47DFBAF43592ABC59A2E824C586251027C8CF69CBE58433D72EA433"
+  },
+  {
+    "file": "Resources/Stage1/DiagramPanel.bmp",
+    "source": "UniTrain_Resources/Stage1/diagramBase.bmp",
+    "sha256": "4E7AA0209D6EC8B675B8222421076C6EEB9C30BD01B7627A4FF707C38CF4409F"
+  },
+  {
+    "file": "Resources/Stage1/RailBoard.bmp",
+    "source": "UniTrain_Resources/Stage1/rail.bmp",
+    "sha256": "B616CE37928AF228DF9533379DA704B64007F5E363C564A9301BE87EE1647BC9"
+  },
+  {
+    "file": "Resources/Stage1/RailPanel.bmp",
+    "source": "UniTrain_Resources/Stage1/railBase.bmp",
+    "sha256": "3BC70E498F1733A255173990DC59E2783380EABE2C058FC68325004D20D07EAD"
+  },
+  {
+    "file": "Resources/Stage1/Train0.bmp",
+    "source": "UniTrain_Resources/Stage1/train.bmp",
+    "sha256": "BDABEABFFE27BEC9F862F9FB44E051BA48622F1305B06405C6A1C5AE25BF6FFE"
+  },
+  {
+    "file": "Resources/Stage1/Train1.bmp",
+    "source": "UniTrain_Resources/Stage1/train1.bmp",
+    "sha256": "F43947F06C4A66BA5F0A179D960893626CC2044850FA590A461BE732C6EA1BCF"
+  },
+  {
+    "file": "Resources/Stage2/ChapterButton.bmp",
+    "source": "UniTrain_Resources/Stage2/diaButtonUp.bmp",
+    "sha256": "9BB677E39960FD7BD0E9E113E32D3D1FB250F32D6B0EDA3C9508D146CF85DC53"
+  },
+  {
+    "file": "Resources/Stage2/ChapterInfo.bmp",
+    "source": "UniTrain_Resources/Stage2/chapterInfo.bmp",
+    "sha256": "F9AA6BF91F419549C54B8CC3A1739E45D6F78ED1E58C1DE74421D065F1A1914C"
+  },
+  {
+    "file": "Resources/Stage2/ChapterPanel.bmp",
+    "source": "UniTrain_Resources/Stage2/chapterBase.bmp",
+    "sha256": "B052CB4A1CD9E4332554F4C2A9524BEAADC4551FF4DD0D82CF1093A0C320B034"
+  },
+  {
+    "file": "Resources/Stage2/ChapterStartButton.bmp",
+    "source": "UniTrain_Resources/Stage2/startButton.bmp",
+    "sha256": "A3189AE0DD327A43FCA092673876529284C0789E9BA467709E1D4EE2EC5D6586"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/DiagramBox.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/diagramBox0.bmp",
+    "sha256": "8FEEB78B1BFAB7E6CA4C916755520AFF50246E9353ACE9819F5C8A0A36CAB9F4"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/EditButton.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/move_ui.bmp",
+    "sha256": "0C7680EE35446C6329C49F685B4F325A932609B94BC1977FD74F3D19A44B8449"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/GreenTrainButton.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/train_green.bmp",
+    "sha256": "DFA0059A46B34544CEF487FAE58DED5C54A8C1C50D23FA0E9A40066DEE2AB03B"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/Node.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/node.bmp",
+    "sha256": "20DCBD6C1F899753E9A2E222DD9E1C0B8D029E835BD4D11FDEE6D7AD34ADD966"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/RedTrainButton.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/train_red.bmp",
+    "sha256": "CA77435A9434C616FFA2021A57CC8FBEB714B75B34CE98968CEE0EE669E0AC2F"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/StartButton.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/startButton.bmp",
+    "sha256": "6A550C0EBE86F511D49560EEE5BCE248B9776D3649F4490C7F35BB90473870FD"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/Station100.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/100.bmp",
+    "sha256": "5760143C1412A8A020D5F15FBA4F0FA14BA666EEB2688BFCA60403A7F47CF088"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/Station101.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/101.bmp",
+    "sha256": "05D45FCA0B79BFA30526A28A183A0E7C46B7411257F6F2D429A453928BA33F02"
+  },
+  {
+    "file": "Resources/Stage2/Diagram/Station102.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram/102.bmp",
+    "sha256": "74D7FF90513A152803BB63B946228D65A477AF5936419FE2FA5166151049D41B"
+  },
+  {
+    "file": "Resources/Stage2/DiagramBoard.bmp",
+    "source": "UniTrain_Resources/Stage2/diagram.bmp",
+    "sha256": "CC2955A4F47DFBAF43592ABC59A2E824C586251027C8CF69CBE58433D72EA433"
+  },
+  {
+    "file": "Resources/Stage2/DiagramPanel.bmp",
+    "source": "UniTrain_Resources/Stage2/diagramBase.bmp",
+    "sha256": "4E7AA0209D6EC8B675B8222421076C6EEB9C30BD01B7627A4FF707C38CF4409F"
+  },
+  {
+    "file": "Resources/Stage2/RailBoard.bmp",
+    "source": "UniTrain_Resources/Stage2/rail.bmp",
+    "sha256": "98DDBDEFFC0AF75F4165A7A9FB51552351CE526A73F6A5EF8CF173C4DCCD3C06"
+  },
+  {
+    "file": "Resources/Stage2/RailPanel.bmp",
+    "source": "UniTrain_Resources/Stage2/railBase.bmp",
+    "sha256": "3BC70E498F1733A255173990DC59E2783380EABE2C058FC68325004D20D07EAD"
+  },
+  {
+    "file": "Resources/Stage2/Train0.bmp",
+    "source": "UniTrain_Resources/Stage2/train.bmp",
+    "sha256": "BDABEABFFE27BEC9F862F9FB44E051BA48622F1305B06405C6A1C5AE25BF6FFE"
+  },
+  {
+    "file": "Resources/Stage2/Train1.bmp",
+    "source": "UniTrain_Resources/Stage2/train1.bmp",
+    "sha256": "F43947F06C4A66BA5F0A179D960893626CC2044850FA590A461BE732C6EA1BCF"
+  }
+]

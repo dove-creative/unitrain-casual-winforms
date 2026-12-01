@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- UniEngine requires these version 10 assemblies on the .NET 9 runtime. -->
+    <Reference Include="System.Text.Json"><HintPath>$(MSBuildThisFileDirectory)packages/UniEngine/System.Text.Json.dll</HintPath></Reference>
+    <Reference Include="System.Text.Encodings.Web"><HintPath>$(MSBuildThisFileDirectory)packages/UniEngine/System.Text.Encodings.Web.dll</HintPath></Reference>
+    <Reference Include="System.IO.Pipelines"><HintPath>$(MSBuildThisFileDirectory)packages/UniEngine/System.IO.Pipelines.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>
+

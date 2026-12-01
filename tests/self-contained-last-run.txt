@@ -1,0 +1,10 @@
+# 독립 실행본 확인 기록
+# 날짜: 2026-12-02, Windows x64
+# 게시: powershell -NoProfile -ExecutionPolicy Bypass -File tools/build.ps1 -Publish
+
+게시: 성공, 경고 0, 오류 0, 실행본 최상위 파일 219개
+실행: DOTNET_ROOT를 빈 폴더로 지정하고 실행본/UniTrainCasual.exe 실행, 예외 없이 동작
+측정: 150% 배율, 인트로 화면에서 CPU 한 코어의 약 23~24% (두 번 측정)
+리소스: Resources 폴더의 BMP 64개 포함
+
+폴더 정리 (2026-12-02): 실행본 폴더를 dist로 변경했다. 현재 실행 경로는 dist/UniTrainCasual.exe이다. 위 기록은 변경 전 실행 결과이며, 폴더 정리 시 동적 테스트는 재실행하지 않았다.

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BlackThunder.UniTest" Version="[0.4.3]" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.6.0" />
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.2.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/UniTrainCasual.WinForms/UniTrainCasual.WinForms.csproj" />
+    <Reference Include="UniEngine"><HintPath>../../packages/UniEngine/UniEngine.dll</HintPath></Reference>
+    <Reference Include="BlackThunder.BlackboxSystem"><HintPath>../../packages/UniEngine/BlackThunder.BlackboxSystem.dll</HintPath></Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces"><HintPath>../../packages/UniEngine/Microsoft.Bcl.AsyncInterfaces.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

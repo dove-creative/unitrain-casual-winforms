@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>UniTrainCasual</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UniEngine"><HintPath>../../packages/UniEngine/UniEngine.dll</HintPath></Reference>
+    <Reference Include="BlackThunder.BlackboxSystem"><HintPath>../../packages/UniEngine/BlackThunder.BlackboxSystem.dll</HintPath></Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces"><HintPath>../../packages/UniEngine/Microsoft.Bcl.AsyncInterfaces.dll</HintPath></Reference>
+    <Content Include="Resources/**/*.bmp" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../LICENSE.md" Link="LICENSE.md" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../packages/UniEngine/LICENSE.md;../../packages/UniEngine/Third Party Notices.md;../../packages/UniEngine/Documentation~/*.txt" Link="Licenses/UniEngine/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

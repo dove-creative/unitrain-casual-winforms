@@ -3,7 +3,7 @@
 [BT Conventions](blackthunder-conventions/README.md)의 C# 규칙과 문서·폴더 구성을 적용한다.
 
 - 원본: https://github.com/dove-creative/blackthunder-conventions
-- 고정 리비전: 523bf8c867d399f0741211095d57465c55a14da3
+- 고정 리비전: bed51ce61cdc1092cbc14f42dc0e0335eaf58adb
 - 제출물에는 문서 스냅샷을 포함한다. Git 연결이나 서브모듈 초기화는 필요하지 않다.
 - Visual Studio 2022 17.14 호환을 위해 앱과 검사는 net9.0-windows를 사용한다. 이 과제에서는 실행 프로젝트의 최신 LTS 기본 기준보다 설치된 Visual Studio와의 호환을 우선한다.
 - C# 문법은 9.0을 사용한다. global.json으로 .NET SDK 9.0.3xx를 선택한다.

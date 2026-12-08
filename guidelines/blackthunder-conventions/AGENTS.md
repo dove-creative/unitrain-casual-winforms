@@ -5,9 +5,9 @@
 - 작업 시작 전 `README.md`와 작업에 관련된 컨벤션 또는 지침을 확인한다.
 - 문서 작업 시, 별도 지침이 없다면 `conventions/01. dove Documentation Convention.md`를 따른다.
 - 코드 또는 예시 작업 시, 공통 규칙도 함께 수록된 해당 언어의 컨벤션을 기본 문서로 읽는다.
-- C# 작업에는 `conventions/02. dove CSharp Convention.md`를, TypeScript 작업에는 `conventions/02. dove CF Convention.md`를 적용한다.
-- Python 작업에는 `conventions/02. dove Python Convention.md`를 적용한다.
-- 언어별 문서가 없는 C 계열 언어는 `conventions/02. dove CF Convention.md`를 기본 문서로 읽는다. 그 밖의 언어별 문서가 없는 언어나 언어 간 공통 기준은 `conventions/02. dove Common Convention.md`를 참고한다.
+- C# 작업에는 `conventions/02.1.1. dove CSharp Convention.md`를, TypeScript 작업에는 `conventions/02.1. dove CF Convention.md`를 적용한다.
+- Python 작업에는 `conventions/02.2. dove Python Convention.md`를 적용한다.
+- 언어별 문서가 없는 C 계열 언어는 `conventions/02.1. dove CF Convention.md`를 기본 문서로 읽는다. 그 밖의 언어별 문서가 없는 언어나 언어 간 공통 기준은 `conventions/02. dove Common Convention.md`를 참고한다.
 - 코드 컨벤션의 적용 우선순위는 프로젝트 지침·설정 → 언어별 컨벤션 → C 계열 컨벤션(해당 언어만) → 공통 컨벤션이다.
 - 작업 유형에 해당하는 구체적인 지침이 `instructions`에 존재한다면 해당 지침을 따른다.
 - 필요한 문서만 읽고 프로젝트와 관계없는 규칙을 임의로 적용하지 않는다.

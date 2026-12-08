@@ -43,9 +43,11 @@ git submodule update --init --recursive
 - [BlackThunder Conventions Overview](conventions/00.%20Overview.md): 컨벤션의 목적과 선택 기준
 - [01. dove Documentation Convention](conventions/01.%20dove%20Documentation%20Convention.md): 문서 작성 기준
 - [02. dove Common Convention](conventions/02.%20dove%20Common%20Convention.md): 모든 언어에 공통으로 적용하는 코드 작성 기준
-- [02. dove CF Convention](conventions/02.%20dove%20CF%20Convention.md): C 계열에 적용되는 공통 규칙과 C 계열 규칙, TypeScript 작업의 기본 문서
-- [02. dove CSharp Convention](conventions/02.%20dove%20CSharp%20Convention.md): C#에 적용되는 공통 규칙, 전용 규칙과 예시
-- [02. dove Python Convention](conventions/02.%20dove%20Python%20Convention.md): Python에 적용되는 공통 규칙, PEP 8 적용 기준, 빈 줄·따옴표 규칙
+- [02.1. dove CF Convention](conventions/02.1.%20dove%20CF%20Convention.md): C 계열에 적용되는 공통 규칙과 C 계열 규칙, TypeScript 작업의 기본 문서
+- [02.1.1. dove CSharp Convention](conventions/02.1.1.%20dove%20CSharp%20Convention.md): C#에 적용되는 공통 규칙, 전용 규칙과 예시
+- [02.2. dove Python Convention](conventions/02.2.%20dove%20Python%20Convention.md): Python에 적용되는 공통 규칙, PEP 8 적용 기준, 빈 줄·따옴표 규칙
+- [03.1. Rack](conventions/03.1.%20Rack.md): 요소를 의존관계에 따라 상위·하위 구획으로 나누어 배치하는 표현 방식
+- [03.2. Twin Turbo Composition (TTC)](conventions/03.2.%20Twin%20Turbo%20Composition%20%28TTC%29.md): 시스템 구성을 Unit과 Component로 나누어 단계적으로 구체화하는 다이어그램 표현 방식
 
 ### 3-2. 작업 지침
 
